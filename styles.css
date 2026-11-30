@@ -15,19 +15,31 @@ body{
 .main-header{
   width: 100%;
   background: #fff;
-  height: auto
+  height: auto;
+  font-family:'Poppins'
 
 }
-.header{
-  max-width: 1440px;
-  width: 92%;
-  margin: 0 auto;
+.header {
+  font-family: 'Poppins';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 85px;
+    z-index: 1000;
 
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 1.2rem 0;
+  align-items: center;
+  padding-left: 12%;
+  
 
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  
 }
 
 .logo{
@@ -129,6 +141,7 @@ border-radius: 5px;
   gap: 30px;
   position: relative;
   margin-bottom: 96px;
+  margin-top: 124px;
 }
 
 .hero-text-box{
@@ -960,7 +973,7 @@ font-size: 16px;
 }
 .footer{
   display: grid;
-  grid-template-columns: 1.4fr 0.8fr 0.8fr 1.2fr 0.8fr;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr 1.2fr ;
   gap: 40px;
   align-items: start;
 
@@ -1111,58 +1124,10 @@ color: #65d47c;
   height: 20px;
   width: 20px;
 }
-
-.footer-news-lwtter{
+.footer-bottom{
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
 }
 
-.footer-news-lwtter h3{
-  font-size: 13px;
-  
-}
-
-.footer-news-lwtter p{
-  font-size: 13px;
-  color: #c9d9ce;
-  line-height: 1.6;
-  margin: 0 0 18px;
-}
-
-.newsletter-input{
-  width: 100%;
-  height: 43px;
-  padding: 0 14px;
-  border: none;
-  outline: none;
-  border-radius: 8px;
-  background: #fff;
-  color: #17221a;
-  font-size: 12px;
-}
-
-.newsletter-input::placeholder{
-  color: #929b94;
-}
-
-.inputs{
-  display: flex;
-  align-items: center;
-}
-
-.inputs a{
-  border-radius: 3px;
-  border: 1px solid #647067;
-  padding: 13.5px;
-  margin-left: -40px;
-  background-color: #079b35;
-  font-size: 13px;
-  color: #c9d9ce;
-  text-decoration: none;
-  font-size: 15.3px;
-  ;
-}
 
 .footer-bottom{
   grid-column: 1/-1;
@@ -1187,6 +1152,7 @@ color: #65d47c;
   .header{
     display: flex;
     align-items: center;
+   
 
    
 
@@ -1301,10 +1267,12 @@ width: 100px;
 @media screen and (max-width: 767px) {
 
 .header{
+  position: fixed;
   display: flex;
 align-items: center;
 justify-content: space-between;
-
+padding-left: 0;
+ 
 }
   .nav-links,
     .nav-cta{
@@ -1350,9 +1318,7 @@ display: none;
   transition: all 0.3s ease;
 }
 
-.header{
-  position: relative;
-}
+
 .header-nav{
   display: none;
  
@@ -1494,6 +1460,9 @@ padding: 40px 0;
 
 .step-text-box .eyebrow{
   order: 1;
+  display: block;
+  margin: 0 auto;
+    margin-bottom: 15px;
 }
 
 
@@ -1504,6 +1473,7 @@ padding: 40px 0;
 .step-img-box{
   order: 3;
   margin-bottom: 30px;
+
 }
 
 .step-img-box img{
@@ -1522,6 +1492,12 @@ padding: 40px 0;
 
 .section-testimonial{
   padding: 40px 0;
+
+
+}
+.section-testimonial .eyebrow{
+  margin: 0;
+  margin-bottom: 15px;
 }
 
 
@@ -1538,6 +1514,7 @@ padding: 40px 0;
 
 .testimonial-card{
   padding: 20px;
+  max-width: 300px;
 }
 
 .author-box{
@@ -1562,9 +1539,14 @@ padding: 40px 0;
 .section-pricing-faq h2{
   font-size: 26px;
   max-width: 380px;
-  text-align: center;
+  text-align: left;
 }
 
+
+.section-pricing-faq .eyebrow{
+  margin: 0;
+  margin-bottom: 15px;
+}
 
 
 
@@ -1576,11 +1558,12 @@ padding: 40px 0;
 .pricing-card-row{
   grid-template-columns: 1fr;
   gap: 34px;
+  margin-bottom: 4rem;
  
 }
 
 .pricing-card{
-  max-width: 350px;
+  max-width: 270px;
   
 }
 
@@ -1600,6 +1583,9 @@ padding: 40px 0;
     height: 13px;
   }
 
+    .header-nav.active{
+   background: rgba(0, 0, 0, 0.15);
+  }
 
     .hidden-box p {
     font-size: 12.5px;
@@ -1658,5 +1644,7 @@ padding: 40px 0;
 .footer-bottom p{
   font-size: 9px;
 }
+
+
 
 }
