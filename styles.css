@@ -2143,7 +2143,7 @@ button:focus-visible,
   .hero {
     margin-top: 92px;
     padding: 25px 0 15px;
-    margin-bottom: 45px;
+    margin-bottom: 64px;
     gap: 10px;
   }
 
@@ -2170,7 +2170,7 @@ button:focus-visible,
   .section-testimonial,
   .section-pricing-faq {
     padding: 50px 0;
-    margin-bottom: 45px;
+    margin-bottom: 64px;
   }
 
   .heading-secondary,
