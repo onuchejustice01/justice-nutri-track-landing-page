@@ -99,12 +99,12 @@ border-radius: 5px;
 
 .login-btn{
   text-decoration: none;
-  color: #26352a;
+  color: #279b45;
   font-size: 14px;
   font-weight: 500;
   display: inline-block;
   padding: 11px 22px;
-  border: 1px solid #dce5dd;
+  border: 1px solid #279;
   border-radius: 8px;
   transition: all 0.3s ease;
 }
@@ -112,6 +112,7 @@ border-radius: 5px;
 .login-btn:hover{
   background: #f3f8f3;
   border-color: #279b45;
+  transform: translateY(-2px);
 }
 
 .nav-cta{
