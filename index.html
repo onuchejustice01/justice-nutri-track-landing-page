@@ -5,94 +5,111 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nutri-Track</title>
 
-    <link
-  href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-  rel="stylesheet"
-/>
+  <!-- AOS handles the animations that appear as visitors scroll down the page. -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <!-- Fonts used for the different text styles on the website. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <!-- Font Awesome provides the icons used in the footer and other sections. -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
 
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
->
+  <!-- Main stylesheet for the website. -->
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
- <header class="main-header">
+
+  <!-- Header and navigation -->
+  <header class="main-header">
     <div class="header">
+
       <div class="header-left">
         <a href="index.html" class="logo">
           <img src="./images/logo-img.PNG" class="logo-img">
         </a>
-
-        </a>
-          
       </div>
 
+      <!-- These links take visitors to the different sections of the page. -->
+      <nav class="header-nav">
+        <a href="#home" class="nav-links">Home</a>
+        <a href="#features" class="nav-links">Features</a>
+        <a href="#faq" class="nav-links">FAQ</a>
+        <a href="#pricing" class="nav-links">Pricing</a>
+        <a href="#contacts" class="nav-links">Contacts</a>
+      </nav>
 
-      
-        <nav class="header-nav">
-          <a href="#home" class="nav-links">Home</a>
-          <a href="#features" class="nav-links">Features</a>
-          <a href="#faq" class="nav-links">FAQ</a>
-          <a href="#pricing" class="nav-links">Pricing</a>
-          <a href="#contacts" class="nav-links">Contacts</a>
-        </nav>
+      <div class="header-right">
+        <a class="login-btn nav-cta">Login</a>
+        <a class="nav-cta">Get Started</a>
+      </div>
 
-        <div class="header-right">
-           <a class="login-btn nav-cta">Login</a>
-          <a class="nav-cta">Get Started</a>
-        </div>
-         <button class="menu-toggle" aria-label="Open navigation">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
+      <!-- This button is used to open the navigation menu on mobile screens. -->
+      <button class="menu-toggle" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
     </div>
 
+    <!-- Hero section: the first thing visitors see when they open the website. -->
     <section class="hero" id="home">
       <div class="hero-text-box">
         <span class="eyebrow">Live healthier. Feel Better</span>
+
         <h1 class="header-primary">
           Track. Plan. <span class="highlight">Thrive</span>
         </h1>
+
         <p class="hero-description">
           NutriTrack helps you monitor your nutrition, track your fitness goals and build health habits-all in one easy platform.
         </p>
+
         <a class="hero-cta-btn">
           Start Tracking Free &rarr;
         </a>
-
       </div>
+
       <div class="hero-img-box">
         <img src="./images/hero-sec-img.PNG">
       </div>
     </section>
- </header>
- <main>
+  </header>
 
+  <main>
+
+    <!-- Features section: gives visitors a quick overview of what NutriTrack offers. -->
     <section class="section-features" id="features">
       <div class="feature-container">
         <span class="eyebrow">Powerful Features</span>
-        <h2 class="heading-secondary">Everything You Need for a <span class="highlight">Healthier You</span></h2>
+
+        <h2 class="heading-secondary">
+          Everything You Need for a <span class="highlight">Healthier You</span>
+        </h2>
+
         <div class="feature-row">
+
+          <!-- Each card introduces one of the main features. -->
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.047 8.287 8.287 0 0 0 9 9.601a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z" />
-  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 0 0 .495-7.468 5.99 5.99 0 0 0-1.925 3.547 5.975 5.975 0 0 1-2.133-1.001A3.75 3.75 0 0 0 12 18Z" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0 1 12 21 8.25 8.25 0 0 1 6.038 7.047 8.287 8.287 0 0 0 9 9.601a8.983 8.983 0 0 1 3.361-6.867 8.21 8.21 0 0 0 3 2.48Z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18a3.75 3.75 0 0 0 .495-7.468 5.99 5.99 0 0 0-1.925 3.547 5.975 5.975 0 0 1-2.133-1.001A3.75 3.75 0 0 0 12 18Z" />
+            </svg>
 
             <h3>
               Track Calories
             </h3>
+
             <p>
               Monitor your daily calorie intake easily.
             </p>
@@ -100,25 +117,27 @@
 
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" />
+            </svg>
 
             <h3>
               Track Weight
             </h3>
+
             <p>
-            Keep an eye on your progress.
+              Keep an eye on your progress.
             </p>
           </div>
 
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+            </svg>
 
             <h3>
               Plan Meals
             </h3>
+
             <p>
               Get Personalized meal plans.
             </p>
@@ -126,26 +145,27 @@
 
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
+            </svg>
 
             <h3>
               Understand Nutrition
             </h3>
+
             <p>
               Know what you eat.
             </p>
           </div>
 
-
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 0 1-.982-3.172M9.497 14.25a7.454 7.454 0 0 0 .981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 0 0 7.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 0 0 2.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 0 1 2.916.52 6.003 6.003 0 0 1-5.395 4.972m0 0a6.726 6.726 0 0 1-2.749 1.35m0 0a6.772 6.772 0 0 1-3.044 0" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 0 1-.982-3.172M9.497 14.25a7.454 7.454 0 0 0 .981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 0 0 7.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 0 0 2.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 0 1 2.916.52 6.003 6.003 0 0 1-5.395 4.972m0 0a6.726 6.726 0 0 1-2.749 1.35m0 0a6.772 6.772 0 0 1-3.044 0" />
+            </svg>
 
             <h3>
               Reach your Goals
             </h3>
+
             <p>
               Set goals and stay on track.
             </p>
@@ -153,109 +173,120 @@
 
           <div class="feature-card">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="feature-icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 2.994v2.25m10.5-2.25v2.25m-14.252 13.5V7.491a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v11.251m-18 0a2.25 2.25 0 0 0 2.25 2.25h13.5a2.25 2.25 0 0 0 2.25-2.25m-18 0v-7.5a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v7.5m-6.75-6h2.25m-9 2.25h4.5m.002-2.25h.005v.006H12v-.006Zm-.001 4.5h.006v.006h-.006v-.005Zm-2.25.001h.005v.006H9.75v-.006Zm-2.25 0h.005v.005h-.006v-.005Zm6.75-2.247h.005v.005h-.005v-.005Zm0 2.247h.006v.006h-.006v-.006Zm2.25-2.248h.006V15H16.5v-.005Z" />
-</svg>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 2.994v2.25m10.5-2.25v2.25m-14.252 13.5V7.491a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v11.251m-18 0a2.25 2.25 0 0 0 2.25 2.25h13.5a2.25 2.25 0 0 0 2.25-2.25m-18 0v-7.5a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v7.5m-6.75-6h2.25m-9 2.25h4.5m.002-2.25h.005v.006H12v-.006Zm-.001 4.5h.006v.006h-.006v-.005Zm-2.25.001h.005v.006H9.75v-.006Zm-2.25 0h.005v.005h-.006v-.005Zm6.75-2.247h.005v.005h-.005v-.005Zm0 2.247h.006v.006h-.006v-.006Zm2.25-2.248h.006V15H16.5v-.005Z" />
+            </svg>
 
             <h3>
               Build Healthy Habits
             </h3>
+
             <p>
               Small steps. Big change.
             </p>
           </div>
-        </div>
 
-      </div>
+        </div>
       </div>
     </section>
 
+    <!-- How it works: shows visitors the simple steps involved in using NutriTrack. -->
     <section class="section-how">
       <div class="section-how-container">
-          <div class="steps-container">
-            <div class="step-text-box">
-                 <span class="eyebrow">How it works</span>
-              <h2>
-                Your Wellness Journey in <span class="highlight">3 Simple Steps</span>
-              </h2>
-              <div class="steps-row">
+        <div class="steps-container">
+          <div class="step-text-box">
+            <span class="eyebrow">How it works</span>
 
-                <div class="steps">
-                  <p class="steps-no">
-                    1
-                  </p>
-                  <div class="steps-icon">
-                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-</svg>
+            <h2>
+              Your Wellness Journey in <span class="highlight">3 Simple Steps</span>
+            </h2>
 
-                  </div>
-                  <h4 class="step-heading">
-                    Create Your Account
-                  </h4>
-                  <p class="step-description">
-                    Sign up in seconds.
-                  </p>
-                
+            <div class="steps-row">
+
+              <!-- First step: creating an account. -->
+              <div class="steps">
+                <p class="steps-no">
+                  1
+                </p>
+
+                <div class="steps-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  </svg>
+                </div>
+
+                <h4 class="step-heading">
+                  Create Your Account
+                </h4>
+
+                <p class="step-description">
+                  Sign up in seconds.
+                </p>
               </div>
 
+              <!-- Second step: keeping track of meals and progress. -->
+              <div class="steps">
+                <p class="steps-no">
+                  2
+                </p>
 
-                <div class="steps">
-                  <p class="steps-no">
-                    2
-                  </p>
-                  <div class="steps-icon">
-                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 2.994v2.25m10.5-2.25v2.25m-14.252 13.5V7.491a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v11.251m-18 0a2.25 2.25 0 0 0 2.25 2.25h13.5a2.25 2.25 0 0 0 2.25-2.25m-18 0v-7.5a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v7.5m-6.75-6h2.25m-9 2.25h4.5m.002-2.25h.005v.006H12v-.006Zm-.001 4.5h.006v.006h-.006v-.005Zm-2.25.001h.005v.006H9.75v-.006Zm-2.25 0h.005v.005h-.006v-.005Zm6.75-2.247h.005v.005h-.005v-.005Zm0 2.247h.006v.006h-.006v-.006Zm2.25-2.248h.006V15H16.5v-.005Z" />
-</svg>
+                <div class="steps-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 2.994v2.25m10.5-2.25v2.25m-14.252 13.5V7.491a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v11.251m-18 0a2.25 2.25 0 0 0 2.25 2.25h13.5a2.25 2.25 0 0 0 2.25-2.25m-18 0v-7.5a2.25 2.25 0 0 1 2.25-2.25h13.5a2.25 2.25 0 0 1 2.25 2.25v7.5m-6.75-6h2.25m-9 2.25h4.5m.002-2.25h.005v.006H12v-.006Zm-.001 4.5h.006v.006h-.006v-.005Zm-2.25.001h.005v.006H9.75v-.006Zm-2.25 0h.005v.005h-.006v-.005Zm6.75-2.247h.005v.005h-.005v-.005Zm0 2.247h.006v.006h-.006v-.006Zm2.25-2.248h.006V15H16.5v-.005Z" />
+                  </svg>
+                </div>
 
-                  </div>
-                  <h4 class="step-heading">
-                    Track & Plan
-                  </h4>
-                  <p class="step-description">
-                    Long meals, track progress.
-                  </p>
-                
+                <h4 class="step-heading">
+                  Track & Plan
+                </h4>
+
+                <p class="step-description">
+                  Long meals, track progress.
+                </p>
               </div>
 
+              <!-- Third step: working towards a healthier lifestyle. -->
+              <div class="steps">
+                <p class="steps-no">
+                  3
+                </p>
 
-                <div class="steps">
-                  <p class="steps-no">
-                    3
-                  </p>
-                  <div class="steps-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
-  <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 0 1-.982-3.172M9.497 14.25a7.454 7.454 0 0 0 .981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 0 0 7.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 0 0 2.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 0 1 2.916.52 6.003 6.003 0 0 1-5.395 4.972m0 0a6.726 6.726 0 0 1-2.749 1.35m0 0a6.772 6.772 0 0 1-3.044 0" />
-</svg>
+                <div class="steps-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 0 1-.982-3.172M9.497 14.25a7.454 7.454 0 0 0 .981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 0 0 7.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 0 0 2.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 0 1 2.916.52 6.003 6.003 0 0 1-5.395 4.972m0 0a6.726 6.726 0 0 1-2.749 1.35m0 0a6.772 6.772 0 0 1-3.044 0" />
+                  </svg>
+                </div>
 
-                  </div>
-                  <h4 class="step-heading">
-                    Achieve Your Goal
-                  </h4>
-                  <p class="step-description">
-                    Live a healthier, happier you.
-                  </p>
-                
+                <h4 class="step-heading">
+                  Achieve Your Goal
+                </h4>
+
+                <p class="step-description">
+                  Live a healthier, happier you.
+                </p>
               </div>
 
-              </div>
-            
-
-            </div>
-
-            <div class="step-img-box">
-              <img src="./images/how it works img.PNG">
             </div>
           </div>
+
+          <div class="step-img-box">
+            <img src="./images/how it works img.PNG">
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- Testimonials: lets visitors see what other users think about NutriTrack. -->
     <section class="section-testimonial">
       <div class="section-container">
         <span class="eyebrow">What our Users Say</span>
-        <h2><span class="highlight">R</span>eal People. <span class="real-results-text"><span class="highlight">R</span>eal Results.</span></h2>
+
+        <h2>
+          <span class="highlight">R</span>eal People.
+          <span class="real-results-text"><span class="highlight">R</span>eal Results.</span>
+        </h2>
 
         <div class="testimonial-row">
+
           <div class="testimonial-card">
             <p>
               "NutriTrack has completely changed the way i eat. I feel more energetic
@@ -265,15 +296,15 @@
             <div class="author-box">
               <div class="author-details">
                 <img src="./images/testimonials/justice-new-testimonial-1.PNG" class="author-img">
-                  <h6>
-                    Justice O. Omachonu
-                  </h6>
-                  <p>Lagos Nigeria</p>
 
+                <h6>
+                  Justice O. Omachonu
+                </h6>
 
+                <p>Lagos Nigeria</p>
               </div>
 
-                 <img src="./images/rating-img.PNG" class="rating-img">
+              <img src="./images/rating-img.PNG" class="rating-img">
             </div>
           </div>
 
@@ -285,10 +316,12 @@
             <div class="author-box">
               <div class="author-details">
                 <img src="./images/testimonials/amanda-testimonial-2.PNG" class="author-img">
-                  <h6>
-                    Nneoma A. Ezealuma
-                  </h6>
-                  <p>Abuja, Nigeria</p>
+
+                <h6>
+                  Nneoma A. Ezealuma
+                </h6>
+
+                <p>Abuja, Nigeria</p>
               </div>
 
               <img src="./images/rating-img.PNG" class="rating-img">
@@ -302,36 +335,49 @@
 
             <div class="author-box">
               <div class="author-details">
-                 <img src="./images/testimonials/testimonia-4.PNG" class="author-img">
-                  <h6>
-                    Adaobi M
-                  </h6>
-                  <p>Lagos Nigeria</p>
+                <img src="./images/testimonials/testimonia-4.PNG" class="author-img">
+
+                <h6>
+                  Adaobi M
+                </h6>
+
+                <p>Lagos Nigeria</p>
               </div>
 
-                <img src="./images/4-rating-new-star.PNG" class="rating-img rating-4-img">
+              <img src="./images/4-rating-new-star.PNG" class="rating-img rating-4-img">
             </div>
           </div>
+
         </div>
-
       </div>
-
     </section>
 
-    <section class="section-pricing-faq" id="pricing">
+    <!-- Pricing and FAQ are placed together so visitors can compare plans and find answers. -->
+    <section class="section-pricing-faq" id="pricing" data-aos="zoom-in">
       <div class="container">
         <div class="section-grid">
+
+          <!-- Pricing cards show what is included in each plan. -->
           <div class="pricing-box">
             <span class="eyebrow">Simple & Flexible pricing</span>
-            <h2>Choose the Plan <span class="highlight">That Fits You</span></h2>
+
+            <h2>
+              Choose the Plan <span class="highlight">That Fits You</span>
+            </h2>
 
             <div class="pricing-card-row">
+
               <div class="pricing-card">
-                  <h3>
-                Free Plan
-              </h3>
-              <p class="pricing-subheading">perfect for getting started</p>
-              <p class="pricing"><span class="price">$0</span> /month</p>
+                <h3>
+                  Free Plan
+                </h3>
+
+                <p class="pricing-subheading">perfect for getting started</p>
+
+                <p class="pricing">
+                  <span class="price">$0</span> /month
+                </p>
+
                 <ul class="pricing-benefits">
                   <li>Track calories & weight</li>
                   <li>Basic meal planner</li>
@@ -339,16 +385,19 @@
                 </ul>
 
                 <a class="pricing-cta-btn"> Get Started</a>
-            
               </div>
-            
 
-             <div class="pricing-card">
-              <h3>
-                Premium Plan
-              </h3>
-              <p class="pricing-subheading">perfect for getting started</p>
-              <p class="pricing"><span class="price">$9.99</span> /month</p>
+              <div class="pricing-card">
+                <h3>
+                  Premium Plan
+                </h3>
+
+                <p class="pricing-subheading">perfect for getting started</p>
+
+                <p class="pricing">
+                  <span class="price">$9.99</span> /month
+                </p>
+
                 <ul class="pricing-benefits">
                   <li>All Free features</li>
                   <li>Advanced analytics</li>
@@ -357,14 +406,19 @@
                 </ul>
 
                 <a class="pricing-cta-btn"> Get Started</a>
-            </div>
+              </div>
 
-             <div class="pricing-card">
-              <h3>
-                Pro Plan
-              </h3>
-              <p class="pricing-subheading">perfect for getting started</p>
-              <p class="pricing"><span class="price">$14.99</span> /month</p>
+              <div class="pricing-card">
+                <h3>
+                  Pro Plan
+                </h3>
+
+                <p class="pricing-subheading">perfect for getting started</p>
+
+                <p class="pricing">
+                  <span class="price">$14.99</span> /month
+                </p>
+
                 <ul class="pricing-benefits">
                   <li>All Premium features</li>
                   <li>Nutritional coach support</li>
@@ -372,246 +426,340 @@
                 </ul>
 
                 <a class="pricing-cta-btn"> Get Started</a>
+              </div>
+
             </div>
           </div>
-          </div>
 
+          <!-- FAQ accordion: each question can be opened to reveal its answer. -->
           <div class="faq-box" id="faq">
             <span class="eyebrow">Frequently asked questions</span>
+
             <h2 class="faq-main-heading">
               Got Questions?<br>
               <span class="highlight">We've got answers.</span>
             </h2>
+
             <div class="questions">
+
               <div class="item">
-                   <p class="number">01</p>
-               <p class="text">What is NutriTrack?</p>
+                <p class="number">01</p>
+                <p class="text">What is NutriTrack?</p>
 
-               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-</svg>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
 
-<div class="hidden-box">
-  <p>
-NutriTrack is a nutrition tracking platform that helps you monitor your daily food intake,
- understand your eating habits, and make more informed food choices.
-  </p>
-
-</div>
+                <div class="hidden-box">
+                  <p>
+                    NutriTrack is a nutrition tracking platform that helps you monitor your daily food intake,
+                    understand your eating habits, and make more informed food choices.
+                  </p>
+                </div>
               </div>
 
-                      <div class="item">
-                   <p class="number">02</p>
-               <p class="text">How does NutriTrack work?</p>
+              <div class="item">
+                <p class="number">02</p>
+                <p class="text">How does NutriTrack work?</p>
 
-               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-</svg>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
 
-<div class="hidden-box">
-  <p>
-      Simply log the meals you eat throughout the day. 
-      NutriTrack helps you keep track of your nutrition and monitor your daily progress.
-  </p>
-
-</div>
+                <div class="hidden-box">
+                  <p>
+                    Simply log the meals you eat throughout the day.
+                    NutriTrack helps you keep track of your nutrition and monitor your daily progress.
+                  </p>
+                </div>
               </div>
 
-                      <div class="item">
-                   <p class="number">03</p>
-               <p class="text">Can I use NutriTrack to improve my eating habits?</p>
+              <div class="item">
+                <p class="number">03</p>
+                <p class="text">Can I use NutriTrack to improve my eating habits?</p>
 
-               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-</svg>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
 
-<div class="hidden-box">
-  <p>
-Absolutely! NutriTrack helps you become more aware of your food choices and build healthier,
- more balanced eating habits over time.
-  </p>
-
-</div>
+                <div class="hidden-box">
+                  <p>
+                    Absolutely! NutriTrack helps you become more aware of your food choices and build healthier,
+                    more balanced eating habits over time.
+                  </p>
+                </div>
               </div>
 
+              <div class="item">
+                <p class="number">04</p>
+                <p class="text">Can Nutri Track help me manage my weight?</p>
 
-                <div class="item">
-                   <p class="number">04</p>
-               <p class="text">Can Nutri Track help me manage my weight?</p>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
 
-               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
-  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
-</svg>
-
-<div class="hidden-box">
-  <p>
-Yes! Nutri Track helps you understand your eating habits, monitor your nutrition, and make balanced food choices that support your personal health and weight-management goals.
-  </p>
-
-</div>
+                <div class="hidden-box">
+                  <p>
+                    Yes! Nutri Track helps you understand your eating habits, monitor your nutrition, and make balanced food choices that support your personal health and weight-management goals.
+                  </p>
+                </div>
               </div>
 
-             
-              
-              </div>
-
-               
             </div>
-
-        
           </div>
+
         </div>
       </div>
     </section>
- </main>
 
- <footer class="footer">
-  <div class="footer-left">
-    <div class="footer-brand">
-      <img src="./images/logo-img.PNG" class="logo-img">
-      <span>Eat Better. Live Healthier</span>
+  </main>
+
+  <!-- Final CTA: gives visitors one more reason to get started before reaching the footer. -->
+  <section class="section-cta" id="get-started" data-aos="fade-up">
+    <div class="cta-container">
+
+      <div class="cta-content">
+        <span class="cta-eyebrow">Your healthier routine starts here</span>
+
+        <h2>
+          Small steps today. <span>Healthier days ahead.</span>
+        </h2>
+
+        <p>
+          Make every meal count, understand your progress, and build habits that help you feel your best. Start your NutriTrack journey today.
+        </p>
+
+        <div class="cta-actions">
+          <a href="#pricing" class="cta-primary">
+            Get Started for Free <span aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a href="#features" class="cta-secondary">
+            Explore Features
+          </a>
+        </div>
+
+        <div class="cta-note">
+          <span class="cta-check" aria-hidden="true">&#10003;</span>
+          No pressure. Just a better way to build healthy habits.
+        </div>
+      </div>
+
+      <!-- These decorative elements add some visual interest to the CTA. -->
+      <div class="cta-decoration" aria-hidden="true">
+        <div class="cta-orbit cta-orbit-one"></div>
+        <div class="cta-orbit cta-orbit-two"></div>
+        <div class="cta-leaf cta-leaf-one">&#10022;</div>
+        <div class="cta-leaf cta-leaf-two">&#10022;</div>
+
+        <div class="cta-stat-card">
+          <span class="cta-stat-icon">
+            <i class="fa-solid fa-seedling"></i>
+          </span>
+
+          <span class="cta-stat-label">Your next chapter</span>
+
+          <strong>Starts with one step.</strong>
+
+          <span class="cta-stat-line"><span></span></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="cta-content">
+    <h2>Ready to Take Control of Your Health?</h2>
+    <p>Start making healthier choices and building better habits with NutriTrack today.</p>
+    <a href="#" class="cta-button">Get Started Today</a>
+  </div>
+</section>
+
+
+
+
+  <!-- Footer: contains the brand, useful links, resources and contact details. -->
+  <footer class="footer" data-aos="fade-up">
+
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="./images/logo-img.PNG" class="logo-img">
+        <span>Eat Better. Live Healthier</span>
+      </div>
+
+      <!-- Social media links. -->
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+      </div>
     </div>
 
-       <div class="footer-socials">
-    <a href="#" aria-label="Facebook">
-      <i class="fab fa-facebook-f"></i>
-    </a>
-
-    <a href="#" aria-label="Facebook">
-      <i class="fab fa-instagram"></i>
-    </a>
-
-    <a href="#" aria-label="Facebook">
-      <i class="fab fa-linkedin-in"></i>
-    </a>
-
-    <a href="#" aria-label="Facebook">
-      <i class="fab fa-x-twitter"></i>
-    </a>
-
-
-  </div>
-  </div>
-
- 
-   <nav class="footer-nav">
-    <h3>Quick Links</h3>
+    <!-- Quick links for navigating the website. -->
+    <nav class="footer-nav">
+      <h3>Quick Links</h3>
       <a href="#">Home</a>
       <a href="#">Features</a>
       <a href="#">FAQ</a>
       <a href="#">Pricing</a>
-  </nav>
+    </nav>
 
+    <!-- Other useful resources for visitors. -->
+    <div class="footer-resources">
+      <h3>Resources</h3>
 
-  <div class="footer-resources">
-    <h3>Resources</h3>
-    <ul class="resources-list">
-      <li>Blog</li>
-    <li>Nutrition tips</li>
-    <li>Healthy recipes</li>
-    <li>Wellness Guide</li>
-  </ul>
-  </div>
+      <ul class="resources-list">
+        <li>Blog</li>
+        <li>Nutrition tips</li>
+        <li>Healthy recipes</li>
+        <li>Wellness Guide</li>
+      </ul>
+    </div>
 
-  <div class="footer-contacts" id="contacts">
-    <h3>Contacts</h3>
-    <ul class="contact-list">
+    <!-- Contact information for anyone who wants to get in touch. -->
+    <div class="footer-contacts" id="contacts">
+      <h3>Contacts</h3>
+
+      <ul class="contact-list">
+
         <div class="contact-box">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
-              </svg>
-
-            <li><a href="tel:+2348115891772" class="contact-no">+234-703-045-7046</a></li>
-        </div>
-        
-        <div class="contact-box">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
             <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
           </svg>
 
-             <li><a href="tel:+2348027879570" class="contact-no">+234-703-222-2222</a></li>
+          <li>
+            <a href="tel:+2348115891772" class="contact-no">+234-703-045-7046</a>
+          </li>
         </div>
 
         <div class="contact-box">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
-          </svg>         
-              <a href="mailto:blissanalyticsng@gmail.com" class="contact-mail">
-              justiceonuche613@gmail.com
-          </a>
-      </li>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+          </svg>
+
+          <li>
+            <a href="tel:+2348027879570" class="contact-no">+234-703-222-2222</a>
+          </li>
         </div>
 
-    </ul>
+        <div class="contact-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="footer-contact-icon">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+          </svg>
 
+          <a href="mailto:blissanalyticsng@gmail.com" class="contact-mail">
+            justiceonuche613@gmail.com
+          </a>
+        </div>
+
+      </ul>
     </div>
 
- <div class="footer-bottom">
-    <p>© 2025 AfroLearn. All rights reserved. </p>
-    <p>Learn the skills. Build the portfolio.</p>
-   </div>
- </footer>
- <script>
+    <!-- Copyright and closing message. -->
+    <div class="footer-bottom">
+      <p>© 2025 AfroLearn. All rights reserved.</p>
+      <p>Learn the skills. Build the portfolio.</p>
+    </div>
 
-// <--for aos animation -->
-     AOS.init({
-  duration: 1600,
-  delay: 100,
-  offset: 100,
-  easing: 'ease-in-out',
-  once: false,
-  mirror: false,
-});
+  </footer>
 
-   
-  //  javascript for the nav-bar menu toggle button 
-const menuToggle = document.querySelector(".menu-toggle");
-const headerNav = document.querySelector(".header-nav");
+  <!-- A small section used to check that the AOS animation is working. -->
+  <div data-aos="zoom-in">
+    <h2>Testing AOS Animation</h2>
+  </div>
 
-menuToggle.addEventListener("click", () => {
-  menuToggle.classList.toggle("active");
-  headerNav.classList.toggle("active");
+  <!-- AOS must load before its initialization code runs. -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-  const isOpen = menuToggle.classList.contains("active");
+  <script>
 
-  menuToggle.setAttribute("aria-expanded", isOpen);
-  menuToggle.setAttribute(
-    "aria-label",
-    isOpen ? "Close navigation" : "Open navigation"
-  );
-});
+    // Initialize the scroll animations.
+    console.log("AOS library:", typeof AOS);
 
-
-// javascript toggle for the FAQ accordion component
-
-
-const items = document.querySelectorAll(".item");
-
-items.forEach(function (item) {
-
-  item.addEventListener("click", function (event) {
-
-    // Prevent clicks inside the answer from toggling the accordion
-    if (event.target.closest(".hidden-box")) return;
-
-    // Check if the clicked item is already open
-    const isOpen = item.classList.contains("open");
-
-    // Close all accordion items
-    items.forEach(function (item) {
-      item.classList.remove("open");
+    AOS.init({
+      duration: 1000,
+      once: false
     });
 
-    // Open the clicked item if it wasn't already open
-    if (!isOpen) {
-      item.classList.add("open");
-    }
+    console.log("AOS initialized");
 
+
+    // This handles opening and closing the mobile navigation menu.
+    const menuToggle = document.querySelector(".menu-toggle");
+    const headerNav = document.querySelector(".header-nav");
+
+    menuToggle.addEventListener("click", () => {
+      menuToggle.classList.toggle("active");
+      headerNav.classList.toggle("active");
+
+      const isOpen = menuToggle.classList.contains("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+      );
+    });
+
+
+    // This controls the FAQ accordion so visitors can open and close questions.
+    const items = document.querySelectorAll(".item");
+
+    items.forEach(function (item) {
+
+      item.addEventListener("click", function (event) {
+
+        // Clicking inside an answer should not trigger the accordion again.
+        if (event.target.closest(".hidden-box")) return;
+
+        // Check whether the question that was clicked is already open.
+        const isOpen = item.classList.contains("open");
+
+        // Close all the questions before opening another one.
+        items.forEach(function (item) {
+          item.classList.remove("open");
+        });
+
+        // Only open the clicked question if it was previously closed.
+        if (!isOpen) {
+          item.classList.add("open");
+        }
+
+      });
+
+    });
+
+
+    // Close the navigation menu when a link is clicked
+
+const navLinks = document.querySelectorAll(".header-nav .nav-links");
+
+navLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    headerNav.classList.remove("active");
+    menuToggle.classList.remove("active");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
   });
-
 });
 
- </script>
+  </script>
 
 </body>
 </html>
